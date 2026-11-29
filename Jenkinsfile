@@ -87,7 +87,7 @@ pipeline {
                         --retry-all-errors \
                         --retry-delay 2 \
                         --max-time 5 \
-                        http://127.0.0.1:3000/health
+                        http://127.0.0.1:3005/health
                     then
                         docker logs devops-demo
                         exit 1
