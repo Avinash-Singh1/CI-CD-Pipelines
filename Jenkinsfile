@@ -77,7 +77,7 @@ pipeline {
                     docker run -d \
                     --restart unless-stopped \
                     --name devops-demo \
-                    -p 3000:3000 \
+                    -p 3005:3000 \
                     "$IMAGE:$BUILD_NUMBER"
 
                     sleep 5
