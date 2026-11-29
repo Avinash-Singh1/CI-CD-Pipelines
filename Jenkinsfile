@@ -17,5 +17,12 @@ pipeline {
             curl -fsS --retry 10 --retry-connrefused --retry-delay 1 http://127.0.0.1:3000/health
         ''' } }
     }
-    post { success { echo 'Deployment successful' } failure { echo 'Pipeline failed; inspect console output' } }
+    post {
+    success {
+        echo 'Deployment successful'
+    }
+    failure {
+        echo 'Pipeline failed; inspect console output'
+    }
+}
 }
